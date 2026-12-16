@@ -1,0 +1,19 @@
+# Build output
+target/
+package-input/
+dist/
+MoneyFlow-Desktop/
+*.class
+
+# Local application data
+moneyflow-data.bin
+moneyflow-report-*.csv
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Operating system files
+Thumbs.db
+Desktop.ini
